@@ -1,56 +1,80 @@
-<h1 align="center">Hi there, I'm <a href="https://github.com/GeorgeItsMe" target="_blank">George</a> 
-<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
-<h3 align="center">ML developer and Data Science specialist from Russia.</h3>
+<div align="center">
 
+<a href="https://sibik.tech"><img src="https://sibik.tech/images/me.webp" width="150" alt="Georgii Sibik"/></a>
 
-<h1>Education 📚</h1>
+```text
+                                              ,,    ,,                ,,  ,,        ,,
+                                              db    db                db *MM        db  `7MM
+                                                                          MM              MM
+ .P"Ybmmm .gP"Ya   ,pW"Wq.`7Mb,od8 .P"Ybmmm `7MM  `7MM      ,pP"Ybd `7MM  MM,dMMb.`7MM    MM  ,MP'
+:MI  I8  ,M'   Yb 6W'   `Wb MM' "':MI  I8     MM    MM      8I   `"   MM  MM    `Mb MM    MM ;Y
+ WmmmP"  8M"""""" 8M     M8 MM     WmmmP"     MM    MM      `YMMMa.   MM  MM     M8 MM    MM;Mm
+8M       YM.    , YA.   ,A9 MM    8M          MM    MM      L.   I8   MM  MM.   ,M9 MM    MM `Mb.
+ YMMMMMb  `Mbmmd'  `Ybmd9'.JMML.   YMMMMMb  .JMML..JMML.    M9mmmP' .JMML.P^YbmdP'.JMML..JMML. YA.
+6'     dP                         6'     dP
+Ybmmmd'                           Ybmmmd'
+```
 
+**AI Founder · Product / ML** · Masdar City, Abu Dhabi
 
+[sibik.tech](https://sibik.tech) · [X](https://x.com/geosibik) · [Telegram](https://t.me/geosibik) · [15-min intro](https://calendly.com/geosibik/new-meeting)
 
-* __Yandex Academy Lyceum, September 2022 – Now__
-   * Studied: Python, PyQt, Pygame, Flask, MySQL 
+</div>
 
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=still+studing)](https://git.io/typing-svg)
+---
 
-<br>
+### `01/ now`
 
-* __Yandex Intensive on Data Analysis, October 2023 – December 2023__
-   * Studied: Pandas, Seaborn, Numpy
-   * Certificate: <a href="https://lms.yandex.ru/certificate/check/?certNumber=2309171483&lastName=%D0%A1%D0%B8%D0%B1%D0%B8%D0%BA" target="_blank">2309 171483</a> 
-   * Project: <a href="https://github.com/GeorgeItsMe/YandexProjectDataScience/tree/main" target="_blank">Click</a> 
+- **Founder & CEO of [Feedly](https://feedly.tech)** — AI-powered review analytics for e-commerce and retail. Resident of Yandex AI Startup Lab (12 startups picked from ~1,000). Raised $43K at a $440K valuation, 1M+ reviews processed.
+- **Product Lead & Equity Partner at [InData](https://indata.group)** — enterprise AI, $350K+ in contracts for majors like X5 and VK.
+- **B.Sc. AI Engineering at MBZUAI** — top-10 in AI on CSRankings, full $200K scholarship.
 
-<br>
+### `02/ numbers`
 
-* __Yandex Intensive on Machine Learning, started in February 2024__
-      
-   [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=still+studing)](https://git.io/typing-svg)
+| 10M+ | 1M+ | $440K | 6M+ | $350K+ | $200K |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| monthly rec users<br/>Remanga | reviews processed<br/>Feedly | pre-seed<br/>valuation | receipts / month<br/>VK ads | enterprise AI<br/>delivered | MBZUAI<br/>scholarship |
 
+### `03/ track`
 
+```text
+2026 — now   Founder & CEO · Feedly              AI review analytics · 1M+ reviews · $43K @ $440K
+2025 — now   Product Lead & Partner · InData     $350K+ AI contracts for X5, VK and others
+2025         PM & ML Team Lead · VK × Upmetric   receipt-ad recsys from scratch · 6M+ receipts/mo · 2%+ CTR
+pre-GPT      Look · Tinder for clothes           first B2B SaaS
+2023 — 2024  Founder · Inko (acquired)           comics translation team in 9th grade · 10M+ likes · 100K+ subs
+```
 
-<br>
+### `04/ wins`
 
-<h1>Language and Tools 💬 & 🛠️</h1>
+| | |
+|---|---|
+| 🥇 **Nornickel Hackathon** — 1st place | 1st / 1,878 |
+| 🥈 **“Start to Innovate”** international research conference — 2nd place | 2nd / 5,000+ |
+| 🏆 **PPR Fintech Hackathon** — winner | $2K prize |
+| 🚀 **Central University Accelerator** (T-Bank) | $3.5K grant |
+| 🥉 **Deadline Case Championship** (MOEX, Avito, T-Bank) — 3rd | top 0.1% / 10K |
+| **T1 GenAI National AI Olympiad** — finalist | #32 / ~3,000 |
+| **National Data Analysis Olympiad** — finalist | top 319 / 3,478 |
 
+### `05/ education`
 
+```text
+2026 — 2030  MBZUAI — B.Sc. AI Engineering, full scholarship
+2024 — 2025  Deep Learning School, MIPT · Sirius AI
+2021 — 2025  Yandex Lyceum — CS & Python · Data Analytics
+```
 
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p><a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx01Z1t0R6nJkgvcyXiinwYgyGFPUIFKKSYm513-XUcQ&s" alt="python" width="40" height="40"/> </a> </p>
+### `06/ stack`
 
-<br>
+`Python` `LLM APIs` `RAG` `TypeScript` `Node.js` `React Native / Expo` `aiogram` `Playwright`
 
+---
 
-<h1>Problem solving experience</h1>
+<div align="center">
 
-<h3>Codewars</h3>
+```console
+geo@ex:~$ echo "let's build something"
+```
 
-[![codewars](https://www.codewars.com/users/George_Me/badges/large)](https://www.codewars.com/users/George_Me)   
-<h3>Leetcode</h3>
-
-[![KnlnKS's LeetCode stats](https://leetcode-stats-six.vercel.app/api?username=GeorgeeItsMe&theme=dark)](https://leetcode.com/GeorgeeYeon/)
-
-<h2>How to contact me ✉️</h2>
-
-_Telegram: @GeorgeWangg_
-
-<br>
-
-![](https://komarev.com/ghpvc/?username=GeorgeItsMe)
+</div>
